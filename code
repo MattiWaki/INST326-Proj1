@@ -1,12 +1,3 @@
-"""
-Student Gradebook - Authentication & User Management Module
-Author: Matti
-Date: October 2025
-Description: Secure login, role management, and profile update functions for gradebook system
-5 Students (4 classes each, 4 assignments per class) + 8 Teachers (1 class each)
-NO IMPORTS - Pure Python implementation
-POINTS-BASED GRADING: Regular assignments = 20 points, Major assignments = 50 points
-"""
 
 USERS_DB = {
     "jkirk": {
